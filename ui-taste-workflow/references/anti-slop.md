@@ -1,6 +1,6 @@
 # Anti-slop ban list
 
-Sources: @hewarsaber's 14-item list (X, 2026-12-01), impeccable's detector rules and craft floor (pbakaus/impeccable, Apache-2.0, adapted and condensed), taste-skill copy tells (Leonxlnx/taste-skill, MIT, condensed), and the "tasteful default" clusters from Anthropic's frontend-design skill.
+Sources: @hewarsaber's 14-item list (X, 2026-12-01), impeccable's detector rules and craft floor (pbakaus/impeccable, Apache-2.0, adapted and condensed), taste-skill copy tells (Leonxlnx/taste-skill, MIT, condensed), and the "tasteful default" clusters from Anthropic's frontend-design skill (anthropics/skills, Apache-2.0). Changed from the originals: rules reworded, condensed and merged into one list. Licenses in ../THIRD_PARTY_LICENSES.md.
 
 A ban holds unless `DESIGN.md` deliberately chose the thing for this subject, with a reason. "It looked nice" is not a reason. `scan` marks rules that `scripts/slop_scan.mjs` checks.
 

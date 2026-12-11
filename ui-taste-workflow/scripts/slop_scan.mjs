@@ -3,7 +3,8 @@
 // Usage: node slop_scan.mjs <dir-or-file> [more...]
 // Exit code 1 when any FAIL is found. Silence one line with a comment containing `slop-ignore:<rule-id>`.
 // Rule ideas adapted from impeccable (pbakaus, Apache-2.0), taste-skill (MIT), @hewarsaber's list,
-// Emil Kowalski's skills (MIT) and make-interfaces-feel-better (MIT). This is a regex pass, not a renderer:
+// Emil Kowalski's skills (MIT) and make-interfaces-feel-better (MIT). Changed from the originals: rules
+// rewritten as regex checks. Licenses in ../THIRD_PARTY_LICENSES.md. This is a regex pass, not a renderer:
 // it catches what is written in the code; judge the rendered page with the browser loop.
 
 import fs from 'node:fs';

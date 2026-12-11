@@ -1,6 +1,6 @@
 // Copies cards.json into the CARDS line of index.html,
 // so the page still works when you open it straight from disk.
-// Run from the repo root: node scripts/build.mjs
+// Run from inside the cmsc351-flashcards folder: node scripts/build.mjs
 import fs from 'node:fs';
 
 const cards = JSON.parse(fs.readFileSync('cards.json', 'utf8'));

@@ -59,12 +59,13 @@ This pulls ideas from a lot of people's work. Full list with licenses in `refere
 
 - Anti-slop list: @hewarsaber's 14-item list on X
 - impeccable by pbakaus (Apache-2.0): detector rules, adapted
-- taste-skill by Leonxlnx (MIT): copy tells
+- taste-skill by Leonxlnx, @lexnlin on X (MIT): copy tells
 - extract-taste by ibelick (MIT): the DESIGN.md shape
 - Emil Kowalski's skills and "Polish Your Product" (MIT): the phase 4 order
 - make-interfaces-feel-better by Jakub Krehel (MIT): detail rules
 - Vercel web-interface-guidelines (MIT)
+- Anthropic's frontend-design skill (Apache-2.0): the "tasteful default" clusters
 
 ## License
 
-MIT for my own files (see the LICENSE file at the top of this repo). Adapted parts keep their original licenses.
+MIT for my own files (see the LICENSE file at the top of this repo). The adapted parts are `references/anti-slop.md`, `references/polish.md`, `scripts/slop_scan.mjs` and the DESIGN.md format in `SKILL.md`. They keep their original licenses, and the notices are in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).

@@ -1,9 +1,9 @@
 ---
 name: "gtldr"
-description: "Summarize technical writing as a TL;DR in ASD-STE100 Simplified Technical English. Use when the user types 'gtldr' or asks for an STE / Simplified Technical English summary."
+description: "Summarize technical writing as a TL;DR in the style of ASD-STE100 Simplified Technical English. Use when the user types 'gtldr' or asks for an STE / Simplified Technical English summary."
 ---
 
-# gtldr: TL;DR in ASD-STE100 Simplified Technical English
+# gtldr: TL;DR in the style of ASD-STE100 Simplified Technical English
 
 ## Trigger
 - The user types `gtldr`, `gtldr >`, or `/gtldr`, followed by text, a file, a link or a pasted document.

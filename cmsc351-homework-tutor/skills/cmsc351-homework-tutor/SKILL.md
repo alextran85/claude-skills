@@ -5,7 +5,7 @@ description: "Use when a student works through a CMSC 351 (algorithms) homework 
 
 # CMSC 351 Homework Tutor
 
-How the student wants to be taught CMSC 351 (algorithms). This skill is self-contained: it includes a Socratic tutoring method and the full answer-sheet layout rules (from `homework-sheet-format`), adapted for this course. Follow all of it.
+How the student wants to be taught CMSC 351 (algorithms). This skill is self-contained: it includes a Socratic tutoring method (adapted from Jane Street's socratic-tutor skill, MIT, github.com/janestreet/agent_skills; see THIRD_PARTY_LICENSE.md in the repo folder) and the full answer-sheet layout rules (from `homework-sheet-format`), adapted for this course. Follow all of it.
 
 **Course notes:** your professor's course notes live at YOUR_COURSE_NOTES_URL (or in files the student uploaded to the project). Always teach from those notes.
 

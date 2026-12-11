@@ -67,7 +67,7 @@ To check other rooms, edit the `IDS` line at the top of `scripts/fetch_rooms.js`
 - `scripts/keep_file_input.js`: helps Claude in Chrome upload to Drive
 - `examples/rooms.example.json`: fake data to try it with
 
-## Related repos
+## Related folders
 
 These work together for club events:
 

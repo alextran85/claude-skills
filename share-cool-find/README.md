@@ -44,14 +44,14 @@ You'll need the Slack connector for Slack. For Discord, Claude needs a browser i
 
 - "Share this: https://example.com/cool-repo"
 - "Share this, just Slack"
-- "Post this to Slack and Discord, no need to check with me"
+- "Post this to Slack and Discord"
 - "gtldr" followed by a long doc
 
 ## Making it yours
 
 In `skills/share-cool-find/SKILL.md`, fill in:
 
-- `YOUR_SLACK_CHANNEL` and `YOUR_SLACK_CHANNEL_ID`. Add `YOUR_SLACK_CAREER_CHANNEL` too if you want career stuff to go to its own channel.
+- `YOUR_SLACK_CHANNEL` and `YOUR_SLACK_CHANNEL_ID`. Add `YOUR_SLACK_CAREER_CHANNEL` and `YOUR_SLACK_CAREER_CHANNEL_ID` too if you want career stuff to go to its own channel.
 - `YOUR_DISCORD_CHANNEL`.
 - `YOUR_NAME` for the post prefix.
 

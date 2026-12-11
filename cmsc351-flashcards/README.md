@@ -8,7 +8,7 @@ A one-page flashcard site I made with Claude to study for my CMSC 351 algorithms
 - Tap the card or press Space to flip it. Arrow keys move between cards.
 - Mark each card Got it or Again. The "Needs work" chip shows only the ones you haven't got yet.
 - Shuffle, reset, and a progress bar.
-- Your marks are saved in your browser only. Nothing gets sent anywhere.
+- Your marks are saved in your browser only. The page loads its fonts from Google Fonts and sends nothing else.
 
 The cards are study material in my own words. They're short questions and answers on standard algorithms facts. They aren't course notes, and the worked examples use made-up numbers.
 
@@ -22,10 +22,10 @@ Download the repo and open `cmsc351-flashcards/index.html` in any browser. That'
 
 Or host it for free on GitHub Pages:
 
-1. Fork or clone this repo to your account.
+1. Fork this repo to your GitHub account.
 2. Go to Settings > Pages.
 3. Under "Build and deployment", pick "Deploy from a branch", then `main` and `/ (root)`.
-4. Your cards will be at `https://alextran85.github.io/claude-skills/cmsc351-flashcards/`.
+4. Your cards will be at `https://YOUR_GITHUB_USERNAME.github.io/claude-skills/cmsc351-flashcards/`.
 
 ```bash
 git clone https://github.com/alextran85/claude-skills.git
@@ -44,7 +44,7 @@ The deck lives in `cards.json`. Each card looks like this:
 To swap in your own deck:
 
 1. Edit `cards.json`, or replace it with your own.
-2. Run `node scripts/build.mjs` from the repo root. It copies the cards into `index.html`.
+2. Run `node scripts/build.mjs` from inside the `cmsc351-flashcards` folder. It copies the cards into `index.html`.
 3. Open `index.html` again.
 
 I keep the cards inside `index.html` too, so the page works when you open it straight from your computer. Browsers block loading a separate file that way. If you don't have Node, you can paste your array right into the `const CARDS=[...]` line in `index.html`.

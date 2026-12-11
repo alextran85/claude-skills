@@ -11,7 +11,7 @@ Most of these started as one annoying chore: booking a room, checking five class
 | Folder | What it does |
 |-|-|
 | [daily-class-check](daily-class-check/) | Checks Canvas, Piazza, Gradescope and class sites every morning and sends one "what's due" digest. Gets better from a learnings log. |
-| [cmsc351-homework-tutor](cmsc351-homework-tutor/) | Tutors an algorithms problem set topic by topic with guiding questions, not answers. |
+| [cmsc351-homework-tutor](cmsc351-homework-tutor/) | Tutors an algorithms problem set topic by topic with guiding questions before any answer. |
 | [cmsc351-flashcards](cmsc351-flashcards/) | A one-page, 110-card flashcard site for an algorithms final. No install. |
 
 ### Club and campus
@@ -46,8 +46,16 @@ git clone https://github.com/alextran85/claude-skills.git
 
 Then follow the setup in the folder you want. For most skills that means copying the folder into `~/.claude/skills/` for Claude Code, or zipping it and uploading it in Claude.ai under Settings > Capabilities > Skills.
 
-Anything personal (my accounts, IDs, class links, club details) is swapped for a `YOUR_...` placeholder. Search a folder for `YOUR_` to see what to fill in.
+Anything personal (my accounts, IDs, class links, club details) is swapped for a placeholder. Most start with `YOUR_`; a few are other ALL_CAPS names like `ADVISOR_EMAIL` or `CLUB_EMAIL`. Each folder's README lists what to fill in.
+
+Some skills expect tools from my own setup, like Claude in Chrome or Google, Slack and Gmail connectors. If you don't have one, swap in what you use.
 
 ## License
 
-MIT for my own work. See [LICENSE](LICENSE). Two folders adapt other people's work and say so in their READMEs: `cmsc351-homework-tutor` (Jane Street's socratic-tutor skill, MIT) and `ui-taste-workflow`.
+MIT for my own work. See [LICENSE](LICENSE). Parts that come from other people keep their own licenses:
+
+- `cmsc351-homework-tutor` adapts Jane Street's socratic-tutor skill (MIT). Notice in its `THIRD_PARTY_LICENSE.md`.
+- `ui-taste-workflow` adapts rules from impeccable and Anthropic's frontend-design skill (Apache-2.0) and several MIT skills. Notices in its `THIRD_PARTY_LICENSES.md`.
+- `prune-agent-prose` and `plain-and-short-writing` build on other people's ideas and credit them in their READMEs.
+
+This is a personal project. It isn't affiliated with or endorsed by Anthropic or the University of Maryland.

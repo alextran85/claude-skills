@@ -12,7 +12,7 @@ It's a loop with three parts:
 
 The nightly review also counts drafts I send without changes. After 10 in a row of the same kind, it asks if I want to stop approving that kind every time.
 
-Neither skill changes anything by itself. They only propose. I approve.
+Neither skill changes a rule, a goal or an open item by itself. The weekly cleanup only removes exact duplicate lines and recent-chat notes older than a week. Everything else waits for my yes.
 
 ## Why I made it
 
@@ -40,7 +40,7 @@ Then schedule them: `end-of-day-review` late each evening, and `weekly-memory-cl
 
 ## Making it yours
 
-- Pick a review folder. The skill uses `agent-review/` in your project folder. It's in `.gitignore` because it quotes your messages.
+- Pick a review folder. The skill uses `agent-review/` in your project folder. Add it to your project's `.gitignore`, because it quotes your messages.
 - Point the cleanup at your memory file, like `MEMORY.md`.
 - Edit the message kinds in step 6 of `end-of-day-review` to match what you send.
 - Have other skills with learnings logs? Add them to step 7 so the review promotes them too.

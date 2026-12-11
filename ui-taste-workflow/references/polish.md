@@ -1,6 +1,6 @@
 # Phase 4: polish loop
 
-Order from Emil Kowalski's "Polish Your Product" (aiforui.dev/polish, MIT skills). Apply each step's fixes before starting the next. Steps 1 and 2 are condensed from his break-ui and fix-layout-shift skills (`npx skills add emilkowalski/skills` adds the full versions). Steps 3-5 call skills from the same set.
+Order from Emil Kowalski's "Polish Your Product" (aiforui.dev/polish, MIT skills). Apply each step's fixes before starting the next. Steps 1 and 2 are condensed from his break-ui and fix-layout-shift skills (`npx skills add emilkowalski/skills` adds the full versions). Steps 3-5 call skills from the same set. Changed from the originals: condensed and reworded. License in ../THIRD_PARTY_LICENSES.md.
 
 ## 1. Break it with real data
 Posture: the most annoying real user. Worst-case values are plausible, never random garbage.

@@ -37,7 +37,7 @@ It uses Claude in Chrome to fill the form and Gmail in the browser for the confi
 - "Fill out the CS room form for our officer meeting next Friday, 6 to 7 PM, IRB 2107."
 - "This one's corporate. Check ESJ and fill the form: [Luma link]"
 
-For corporate events it runs the `check-esj` skill first, from the `umd-room-finder` repo.
+For corporate events it runs the `check-esj` skill first, from the `umd-room-finder` folder in this repo.
 
 ## Fill these in first
 

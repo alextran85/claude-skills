@@ -81,13 +81,12 @@ Internal meetings have no Luma page: take the name, date and time from the user'
 2. For corporate events, run check-esj for the date and time window.
 3. Fill section A, then B, then C, using form_input or find refs in the user's tab. The radio groups to set are named `advisor_present`, `corporate_attendees` and `food_or_reception`, plus the event type.
 4. Run a check for empty required fields and unchecked radio groups, and fill any gaps. The unlabeled hidden "Preferred Date" input is always empty; ignore it.
-5. **Stop for the user's review.** Summarize every field, grouped as fixed, from Luma and decisions. Then wait for them to check the form and say to submit, or to make edits.
+5. **Stop for the user's review.** For a corporate event, first ask whether the CS corporate relations office (`CORPORATE_RELATIONS_EMAIL`) has cleared it, since that clearance comes before submitting. Then summarize every field, grouped as fixed, from Luma and decisions. Then wait for them to check the form and say to submit, or to make edits.
 6. **Submit only after the user says to in chat.**
    - Click Submit, then read the page.
    - A success page has a path ending in `/done` and says "Thank you for your request."
    - On an error, read the message, fix the field and submit again.
 7. Remind the user:
-   - Corporate events need clearance from the CS corporate relations office (`CORPORATE_RELATIONS_EMAIL`) before submitting.
    - Drinks must be Pepsi products, since UMD is a Pepsi campus.
    - If the event is within 3 to 5 business days, also email the CS special events team (`SPECIAL_EVENTS_EMAIL`) with "[Urgent]" and the submission ID.
 8. **Find the submission number.**

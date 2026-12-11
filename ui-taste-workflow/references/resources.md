@@ -32,7 +32,7 @@ Also worth knowing: shadcn's own AI Elements, the `@react-bits` registry, 21st.d
 
 | Skill | Upstream | This workflow |
 |---|---|---|
-| taste-skill (@lexnlin) | Leonxlnx/taste-skill, MIT, marketing sites only, heavy (Node 22 + Chrome scripts) | Copy-tell bans folded into anti-slop.md |
+| taste-skill (Leonxlnx, @lexnlin on X) | Leonxlnx/taste-skill, MIT, marketing sites only, heavy (Node 22 + Chrome scripts) | Copy-tell bans folded into anti-slop.md |
 | impeccable (@pbakaus) | pbakaus/impeccable, Apache-2.0, 24 commands, 62 detector rules | Top detector rules folded into anti-slop.md and slop_scan.mjs |
 | Emil Kowalski design eng + animation | emilkowalski/skills, MIT (emil-design-eng, review-animations, animation-performance, mobile-native and more) | Called directly in phase 4 |
 | make-interfaces-feel-better (@jakubkrehel) | MIT, 19 principles | Core rules condensed in polish.md |
