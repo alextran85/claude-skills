@@ -12,7 +12,6 @@ Most of these started as one annoying chore: booking a room, checking five class
 |-|-|
 | [daily-class-check](daily-class-check/) | Checks Canvas, Piazza, Gradescope and class sites every morning and sends one "what's due" digest. Gets better from a learnings log. |
 | [cmsc351-homework-tutor](cmsc351-homework-tutor/) | Tutors an algorithms problem set topic by topic with guiding questions before any answer. |
-| [cmsc351-flashcards](cmsc351-flashcards/) | A one-page, 110-card flashcard site for an algorithms final. No install. |
 
 ### Club and campus
 
