@@ -1,0 +1,15 @@
+{
+  "date_label": "Friday, March 6, 2026",
+  "pulled": "Mar 4, 2026",
+  "event_name": "Club event",
+  "event_start": "18:00",
+  "event_end": "19:00",
+  "hours": "7:00 AM to 10:00 PM",
+  "rooms": [
+    {"name": "ESJ 0202", "id": 2948, "cap": 334, "bookings": [["09:00", "10:15", "MADE 101 · Example Lecture"], ["14:00", "15:15", "FAKE 200 · Sample Course"]]},
+    {"name": "ESJ 0224", "id": 2951, "cap": 244, "bookings": [["11:00", "12:15", "TEST 300 · Placeholder Class"], ["17:30", "18:45", "DEMO 150 · Evening Review"]]},
+    {"name": "ESJ 1224", "id": 2954, "cap": 156, "bookings": []},
+    {"name": "ESJ 2204", "id": 2956, "cap": 156, "bookings": [["08:00", "21:00", "Example All-Day Workshop"]]},
+    {"name": "ESJ 2208", "id": 2957, "cap": 161, "bookings": [["13:00", "16:00", "MOCK 410 · Fake Lab"]]}
+  ]
+}

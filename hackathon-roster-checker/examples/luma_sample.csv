@@ -1,0 +1,7 @@
+api_id,name,first_name,last_name,email,created_at
+evt-6,Sam Rivera,Sam,Rivera,sam.rivera@example.edu,2026-04-20T15:00:00Z
+evt-5,Jane Doe,Jane,Doe,jane.doe@example.com,2026-04-19T12:00:00Z
+evt-4,Chris Lee,Chris,Lee,clee@example.edu,2026-04-18T10:00:00Z
+evt-3,Jane Doe,Jane,Doe,jdoe@example.edu,2026-04-17T09:00:00Z
+evt-2,Pat Kim,Pat,Kim,pkim@example.edu,2026-04-16T08:00:00Z
+evt-1,Taylor Smith,Taylor,Smith,tsmith@example.edu,2026-04-15T07:00:00Z

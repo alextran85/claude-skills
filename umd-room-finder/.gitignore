@@ -1,0 +1,4 @@
+# Generated workbooks and real pulls
+*.xlsx
+rooms.json
+__pycache__/

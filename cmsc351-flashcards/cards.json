@@ -1,0 +1,552 @@
+[
+  {
+    "topic": "Asymptotics",
+    "front": "State the definition of f(n) = O(g(n)).",
+    "back": "There exist C > 0 and n0 such that f(n) ≤ C·g(n) for all n ≥ n0."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "State the definition of f(n) = Ω(g(n)).",
+    "back": "There exist B > 0 and n0 such that f(n) ≥ B·g(n) for all n ≥ n0."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "Limit theorem: lim f/g = 0, = L (0 < L < ∞), = ∞. What does each give?",
+    "back": "0: f = O(g), not Θ. L: f = Θ(g). ∞: f = Ω(g), not O."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "T/F: if f ≠ O(g) then f = Ω(g).",
+    "back": "False. Oscillating functions can be neither."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "T/F: Θ(2ⁿ) = Θ(3ⁿ).",
+    "back": "False. (3/2)ⁿ → ∞, so they differ by more than a constant."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "T/F: Θ(lg n) = Θ(ln n).",
+    "back": "True. Logs of different bases differ by a constant factor."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "Prove 3n² lg n + 5n + 7 = O(n² lg n): give C and n0.",
+    "back": "For n ≥ 2: 5n ≤ 5n² lg n and 7 ≤ 7n² lg n, so the sum ≤ 15n² lg n. C = 15, n0 = 2."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "Prove n² − 10n = Ω(n²): give B and n0.",
+    "back": "For n ≥ 20, 10n ≤ ½n², so n² − 10n ≥ ½n². B = ½, n0 = 20."
+  },
+  {
+    "topic": "Asymptotics",
+    "front": "T/F: binary search is O(n²) in the best case.",
+    "back": "True. O is only an upper bound; Θ(1) ≤ n²."
+  },
+  {
+    "topic": "Recurrences",
+    "front": "Dig down T(n) = 4T(n/2) + n, T(1) = 1. Give the kth line and the closed form.",
+    "back": "T(n) = 4^k T(n/2^k) + n(2^k − 1). With k = lg n: T(n) = 2n² − n."
+  },
+  {
+    "topic": "Recurrences",
+    "front": "Dig down T(n) = 3T(n−1) + 2, T(0) = 1.",
+    "back": "T(n) = 3^k T(n−k) + 3^k − 1; k = n gives 2·3ⁿ − 1."
+  },
+  {
+    "topic": "Recurrences",
+    "front": "Code makes 2 recursive calls on thirds plus n² other work. Recurrence?",
+    "back": "T(n) = 2T(n/3) + n²."
+  },
+  {
+    "topic": "Recurrences",
+    "front": "Σ from i=0 to k of 2^i = ?",
+    "back": "2^(k+1) − 1."
+  },
+  {
+    "topic": "Recurrences",
+    "front": "Σ from i=1 to n−1 of 2i = ?",
+    "back": "(n−1)n."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "Master Theorem Case 2 (extended): f = Θ(n^(log_b a) lg^k n) gives?",
+    "back": "T(n) = Θ(n^(log_b a) lg^(k+1) n)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "4T(n/2) + n²",
+    "back": "log₂4 = 2 = exponent of f: Case 2, Θ(n² lg n)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "7T(n/2) + n²",
+    "back": "log₂7 ≈ 2.81 > 2, f is polynomially smaller: Case 1, Θ(n^(lg 7))."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "4T(n/2) + n² lg n",
+    "back": "log₂4 = 2: Case 2 with k = 1, Θ(n² lg² n)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "8T(n/2) + n⁴",
+    "back": "log₂8 = 3 < 4: Case 3, Θ(n⁴)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "2T(n/2) + f(n) where all you know is f(n) = O(n)",
+    "back": "NA: f could be Θ(n) (Case 2) or Θ(1) (Case 1)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "nT(n/2) + n",
+    "back": "NA: a = n is not a constant."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "T(n/2) + T(n/3) + n by the Master Theorem?",
+    "back": "NA (two different sizes). Use Akra-Bazzi."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "Akra-Bazzi: T(n) = T(n/2) + 2T(n/4) + n.",
+    "back": "(½)^p + 2(¼)^p = 1 at p = 1; ∫ u/u² = ln n, so Θ(n lg n)."
+  },
+  {
+    "topic": "Master Theorem",
+    "front": "T(n) = T(n/2) + Θ(1)",
+    "back": "a = 1, log = 0, f = Θ(n⁰): Case 2, Θ(lg n)."
+  },
+  {
+    "topic": "Coin changing",
+    "front": "Coin DP recurrence and running time with a fixed coin set?",
+    "back": "C[0] = 0, C[n] = 1 + min over coins c ≤ n of C[n − c]. Θ(n) for fixed coins (Θ(nk) with k coins)."
+  },
+  {
+    "topic": "Coin changing",
+    "front": "Coins {1, 3, 4}, amount 6: greedy vs optimal?",
+    "back": "Greedy 4+1+1 = 3 coins; optimal 3+3 = 2. Greedy is not optimal."
+  },
+  {
+    "topic": "Coin changing",
+    "front": "Given a coin DP table, how do you spot the coin values?",
+    "back": "They are the amounts n > 0 with C[n] = 1."
+  },
+  {
+    "topic": "Coin changing",
+    "front": "T/F: greedy is optimal for coins {1, 2}.",
+    "back": "True."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "Kadane update rule.",
+    "back": "maxendingat[i] = max(A[i], maxendingat[i−1] + A[i]); maxoverall = max(maxoverall, maxendingat[i])."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "Kadane: maxendingat[i−1] = 4, maxendingat[i] = 1. Find A[i].",
+    "back": "1 = 4 + A[i], so A[i] = −3."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "Kadane: maxendingat[i−1] = −2, maxendingat[i] = 5. Find A[i].",
+    "back": "A[i] = 5 (starting fresh beats adding −2)."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "D&C MCS on [3, −2, 5, −1 | 2, −6, 4, 1]: left, right, crossing, answer?",
+    "back": "Left 6, right 5, crossing 5 + 2 = 7, answer 7."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "Running times: brute force, D&C, Kadane MCS.",
+    "back": "Θ(n²) (or n³), Θ(n lg n), Θ(n)."
+  },
+  {
+    "topic": "Max contiguous sum",
+    "front": "D&C MCS with a print in each non-base call: what order do prints come out?",
+    "back": "Post-order: both children's prints before the parent's."
+  },
+  {
+    "topic": "Bubble sort",
+    "front": "Bubble sort with no early exit: comparisons on any list of length n? Best case?",
+    "back": "Always n(n−1)/2. Best case Θ(n²)."
+  },
+  {
+    "topic": "Bubble sort",
+    "front": "Bubble sort [4, 1, 3, 2] printing Y on swap, N otherwise.",
+    "back": "YYYNYN (6 = 4·3/2 characters, 4 Y's = 4 inversions)."
+  },
+  {
+    "topic": "Bubble sort",
+    "front": "Number of bubble sort swaps equals?",
+    "back": "The number of inversions in the list."
+  },
+  {
+    "topic": "Bubble sort",
+    "front": "Is bubble sort stable?",
+    "back": "Yes (swaps only on strictly greater)."
+  },
+  {
+    "topic": "Selection sort",
+    "front": "Selection sort [3, 1, 2], print after A[i] = A[minindex], before A[minindex] = temp.",
+    "back": "[1, 1, 2] then [1, 2, 2]."
+  },
+  {
+    "topic": "Selection sort",
+    "front": "T/F: selection sort is stable.",
+    "back": "False: [2a, 2b, 1] becomes [1, 2b, 2a]."
+  },
+  {
+    "topic": "Selection sort",
+    "front": "Selection sort: comparisons and swaps.",
+    "back": "Always n(n−1)/2 comparisons; n−1 swap steps (some may swap an element with itself)."
+  },
+  {
+    "topic": "Insertion sort",
+    "front": "Insertion sort [3, 1, 2], print(A) before A[j+1] = key.",
+    "back": "[3, 3, 2] then [1, 3, 3]."
+  },
+  {
+    "topic": "Insertion sort",
+    "front": "Insertion sort: number of while-loop body runs (shifts) equals?",
+    "back": "The number of inversions."
+  },
+  {
+    "topic": "Insertion sort",
+    "front": "A list has 25 inversions. Smallest possible n?",
+    "back": "n(n−1)/2 ≥ 25, so n ≥ 8."
+  },
+  {
+    "topic": "Insertion sort",
+    "front": "Insertion sort with print before A[j+1] = key: how many prints show a duplicate on sorted input? reverse sorted?",
+    "back": "Sorted: 0. Reverse sorted: all n−1."
+  },
+  {
+    "topic": "Insertion sort",
+    "front": "Insertion sort best case, worst case, stable?",
+    "back": "Θ(n) on sorted input, Θ(n²) worst, stable."
+  },
+  {
+    "topic": "Binary search",
+    "front": "Length-12 list (indices 0..11): which indices are found with exactly 3 prints?",
+    "back": "0, 3, 6, 10 (C = 5, then 2 or 8, then these)."
+  },
+  {
+    "topic": "Binary search",
+    "front": "Binary search on 2^k − 1 elements, target missing: number of loop passes?",
+    "back": "Exactly k."
+  },
+  {
+    "topic": "Binary search",
+    "front": "T/F: on a sorted list with duplicates you can predict which copy is found.",
+    "back": "False."
+  },
+  {
+    "topic": "Binary search",
+    "front": "Binary search best and worst case.",
+    "back": "Θ(1) and Θ(lg n)."
+  },
+  {
+    "topic": "Merge sort",
+    "front": "Merge sort prints once in each call on 2 or more elements. How many prints for n?",
+    "back": "n − 1."
+  },
+  {
+    "topic": "Merge sort",
+    "front": "That print shows up 11 times. What was n?",
+    "back": "n = 12."
+  },
+  {
+    "topic": "Merge sort",
+    "front": "Merge sort recurrence and Θ (best and worst).",
+    "back": "T(n) = 2T(n/2) + Θ(n) = Θ(n lg n) in every case."
+  },
+  {
+    "topic": "Merge sort",
+    "front": "T/F: merge sort is not stable.",
+    "back": "False. It is stable."
+  },
+  {
+    "topic": "Heaps",
+    "front": "1-indexed heap: children and parent of i.",
+    "back": "Children 2i and 2i+1; parent ⌊i/2⌋."
+  },
+  {
+    "topic": "Heaps",
+    "front": "Build max heap from [3, 9, 2, 1, 4, 5].",
+    "back": "[9, 4, 5, 1, 3, 2]."
+  },
+  {
+    "topic": "Heaps",
+    "front": "Heapsort step on max heap [9, 4, 5, 1, 3, 2]: swap, chop, heapify.",
+    "back": "[5, 4, 2, 1, 3 | 9] (root moves right, R)."
+  },
+  {
+    "topic": "Heaps",
+    "front": "Max heap [50, x, 30, 20, 25]: range of x?",
+    "back": "25 ≤ x ≤ 50."
+  },
+  {
+    "topic": "Heaps",
+    "front": "Build heap running time; worst-case swaps for a perfect tree of height k.",
+    "back": "Θ(n); Σ 2^i(k − i)."
+  },
+  {
+    "topic": "Heaps",
+    "front": "T/F: every complete binary tree is a max heap.",
+    "back": "False."
+  },
+  {
+    "topic": "Quicksort",
+    "front": "Lomuto partition of [5, 2, 8, 1, 6, 4] (pivot last).",
+    "back": "[2, 1, 4, 5, 6, 8], pivot 4 at index 2."
+  },
+  {
+    "topic": "Quicksort",
+    "front": "Which elements of [2, 1, 4, 5, 6, 8] could have been the pivot?",
+    "back": "4, 5, 6, 8 (all left ≤ it, all right ≥ it)."
+  },
+  {
+    "topic": "Quicksort",
+    "front": "T/F: a strictly decreasing list (length ≥ 2) can be a partition result.",
+    "back": "False: no element has all smaller on its left and all larger on its right."
+  },
+  {
+    "topic": "Quicksort",
+    "front": "Quicksort best, average, worst, and when worst happens with last pivot.",
+    "back": "Θ(n lg n), Θ(n lg n), Θ(n²) on already sorted input."
+  },
+  {
+    "topic": "Linear-time sorts",
+    "front": "Lower bound for comparison sorts and why.",
+    "back": "Ω(n lg n): a decision tree has n! leaves and lg(n!) = Θ(n lg n)."
+  },
+  {
+    "topic": "Linear-time sorts",
+    "front": "Counting sort running time; comparison based?",
+    "back": "Θ(n + k); not comparison based; stable."
+  },
+  {
+    "topic": "Linear-time sorts",
+    "front": "Radix sort: which digit first, and what must the per-digit sort be?",
+    "back": "Least significant first; the digit sort must be stable."
+  },
+  {
+    "topic": "Linear-time sorts",
+    "front": "Radix [329, 457, 657, 839, 436, 720, 355]: list after the ones digit pass.",
+    "back": "720, 355, 436, 457, 657, 329, 839."
+  },
+  {
+    "topic": "Linear-time sorts",
+    "front": "Counting sort cumulative array with an unknown x: what limits x?",
+    "back": "Cumulative counts are nondecreasing."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "Karatsuba identity.",
+    "back": "(a·10^m + b)(c·10^m + d) = ac·10^(2m) + ((a+b)(c+d) − ac − bd)·10^m + bd."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "Karatsuba recurrence and Θ.",
+    "back": "T(n) = 3T(n/2) + Θ(n) = Θ(n^(lg 3)) ≈ n^1.585."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "Compute (12)(34) by Karatsuba and count SDMs.",
+    "back": "ac = 3, bd = 8, (3)(7) = 21, middle 10: 408 with 3 SDMs."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "2-digit × 2-digit: when does Karatsuba use more than 4 SDMs?",
+    "back": "When a+b ≥ 10 and c+d ≥ 10 (e.g. (49)(76) uses 5)."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "A Karatsuba-style split into 3 pieces needing 6 products: recurrence?",
+    "back": "T(n) = 6T(n/3) + Θ(n)."
+  },
+  {
+    "topic": "Karatsuba",
+    "front": "T/F: Karatsuba always uses fewer SDMs than schoolbook.",
+    "back": "False (small inputs can use more)."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "BFT prints once per dequeue and once per newly discovered vertex on a connected graph. Counts?",
+    "back": "Dequeue prints = V, discovery prints = V − 1 (same for matrix or list)."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "BFT/DFT running time with adjacency list vs matrix.",
+    "back": "Θ(V + E) vs Θ(V²)."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "How do you count different BFTs from a start vertex?",
+    "back": "Multiply m! for each vertex that discovers m new neighbors at once (order free)."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "SPA from 0 on edges 0–1, 0–2, 1–3, 2–3, 3–4 (increasing order). pred list?",
+    "back": "[–, 0, 0, 1, 3]; path to 4 is 0, 1, 3, 4."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "When are two SPA pred lists contradictory?",
+    "back": "When a pred chain gives a longer path than a direct edge would allow (dist would be smaller)."
+  },
+  {
+    "topic": "BFT, DFT, SPA",
+    "front": "T/F: SPA needs a start vertex; Floyd needs a start vertex.",
+    "back": "SPA true; Floyd false."
+  },
+  {
+    "topic": "Dijkstra",
+    "front": "Dijkstra rule for each step.",
+    "back": "Finalize the unfinalized vertex with smallest dist; relax its edges with strict <."
+  },
+  {
+    "topic": "Dijkstra",
+    "front": "Dijkstra from A on A–B 4, A–C 1, C–B 2, B–D 5, C–D 8, D–E 3, C–E 10: finalize order and final dist.",
+    "back": "A, C, B, D, E; dist A0 B3 C1 D8 E11."
+  },
+  {
+    "topic": "Dijkstra",
+    "front": "Same graph: if pred(E) ended as D, what is true of w(C, E)?",
+    "back": "11 < 1 + w(C, E), so w(C, E) > 10."
+  },
+  {
+    "topic": "Dijkstra",
+    "front": "Dijkstra running time (array) and weight restriction.",
+    "back": "Θ(V²); no negative edge weights."
+  },
+  {
+    "topic": "Floyd",
+    "front": "Floyd update in pass by k (dist and pred).",
+    "back": "D[i][j] = min(D[i][j], D[i][k] + D[k][j]); if it improves, pred[i][j] = pred[k][j]."
+  },
+  {
+    "topic": "Floyd",
+    "front": "In pass by k, which row and column never change?",
+    "back": "Row k and column k."
+  },
+  {
+    "topic": "Floyd",
+    "front": "Floyd: negative edges? negative cycles? how to detect one?",
+    "back": "Negative edges fine; negative cycles break it; a negative diagonal entry reveals one."
+  },
+  {
+    "topic": "Floyd",
+    "front": "Floyd running time.",
+    "back": "Θ(V³)."
+  },
+  {
+    "topic": "Floyd",
+    "front": "Modified Floyd stores pred[i][j] = k (the middle vertex). How do you recover a path?",
+    "back": "Recursively: path(i, k) then path(k, j), until pred is null (direct edge)."
+  },
+  {
+    "topic": "MST",
+    "front": "Prim vs Kruskal in one line each.",
+    "back": "Prim: grow one tree, add cheapest edge leaving it. Kruskal: sort edges, add each that makes no cycle."
+  },
+  {
+    "topic": "MST",
+    "front": "Kruskal on AB1, BC2, AC3, BD4, CD5, CE6, DE7.",
+    "back": "AB, BC, (skip AC), BD, (skip CD), CE: weight 13."
+  },
+  {
+    "topic": "MST",
+    "front": "T/F: Prim and Kruskal can give different MSTs.",
+    "back": "True, but only when weights tie; total weight is always the same."
+  },
+  {
+    "topic": "MST",
+    "front": "Why can a claimed Prim order be impossible?",
+    "back": "An added edge doesn't touch the tree so far, or a cheaper edge leaving the tree was available."
+  },
+  {
+    "topic": "MST",
+    "front": "Possible Kruskal running totals?",
+    "back": "Increments must be nondecreasing and there are exactly V − 1 of them."
+  },
+  {
+    "topic": "MST",
+    "front": "How many edges in a spanning tree of a connected graph on n vertices?",
+    "back": "n − 1."
+  },
+  {
+    "topic": "Minimax",
+    "front": "Root MAX, MIN children with leaves (3,12,8), (2,4,6), (x,5,9). When is the third move strictly best?",
+    "back": "min(x, 5) > 3, so x > 3 (x ≥ 4 for integers)."
+  },
+  {
+    "topic": "Minimax",
+    "front": "Minimax rule.",
+    "back": "MAX nodes take the max of children, MIN nodes the min; best move = child achieving the root value."
+  },
+  {
+    "topic": "Huffman",
+    "front": "Huffman for MISSISSIPPI (M1, P2, I4, S4): one code and total bits.",
+    "back": "I 0, S 10, M 110, P 111; 21 bits."
+  },
+  {
+    "topic": "Huffman",
+    "front": "T/F: Huffman codes are fixed-length.",
+    "back": "False; variable-length and prefix-free."
+  },
+  {
+    "topic": "Huffman",
+    "front": "Given a Huffman code table, which letters could have the highest frequency?",
+    "back": "A letter with a strictly highest frequency must have a shortest code; with ties, a top-frequency letter can have a longer code."
+  },
+  {
+    "topic": "P and NP",
+    "front": "Definition of a verifier for decision problem Q.",
+    "back": "Polynomial time V: if Q is YES some certificate x makes V say YES; if Q is NO every x makes V say NO."
+  },
+  {
+    "topic": "P and NP",
+    "front": "Is a verifier that tries all 2ⁿ subsets valid?",
+    "back": "No: it is not polynomial time."
+  },
+  {
+    "topic": "P and NP",
+    "front": "If A ≤p B and B ∈ P, then?",
+    "back": "A ∈ P."
+  },
+  {
+    "topic": "P and NP",
+    "front": "Reduce 'exactly one 5 in n entries' to 'exactly half are 5' by appending z fives.",
+    "back": "z = n − 2."
+  },
+  {
+    "topic": "P and NP",
+    "front": "T/F: 'sort this list' is a decision problem.",
+    "back": "False; a decision problem has a yes/no answer."
+  },
+  {
+    "topic": "P and NP",
+    "front": "Is P ⊆ NP?",
+    "back": "Yes (whether P = NP is open)."
+  },
+  {
+    "topic": "P and NP",
+    "front": "Explain why 'vertex with degree ≥ k' (adjacency matrix) is in P.",
+    "back": "Sum each row and compare to k: Θ(V²)."
+  },
+  {
+    "topic": "Induction",
+    "front": "Induction for merge sort's n − 1 calls with ≥ 2 elements: the step.",
+    "back": "f(n) = 1 + (⌈n/2⌉ − 1) + (⌊n/2⌋ − 1) = n − 1 (strong induction)."
+  },
+  {
+    "topic": "Induction",
+    "front": "Perfect binary tree of height h+1 in terms of height h.",
+    "back": "A root with two subtrees of height h; write the count recurrence first, then prove the closed form."
+  }
+]
